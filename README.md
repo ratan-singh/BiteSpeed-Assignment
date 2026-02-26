@@ -6,7 +6,7 @@ A production-grade visual chatbot flow builder built with **React**, **TypeScrip
 
 ## 🚀 Live Demo
 
-🔗 **[Deployed URL]** — *(replace with your Vercel/Netlify link after deploy)*
+🔗 **[Deployed URL]** — https://bite-speed-assignment-swart.vercel.app/
 
 ## ✨ Features
 
